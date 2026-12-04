@@ -1,4 +1,4 @@
-const CACHE='german-v4';
+const CACHE='german-v5';
 const FILES=['./','./index.html','./audio1.js','./audio2.js','./audio3.js','./audio4.js','./audio5.js','./audio6.js','./audio7.js','./audio8.js','./audio9.js','./audio10.js','./audio11.js','./data.js','./app.js','./manifest.webmanifest','./icon.svg'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES.map(f=>new Request(f,{cache:'reload'})))).then(()=>self.skipWaiting()));});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k.startsWith('german-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()));});
