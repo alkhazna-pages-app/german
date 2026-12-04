@@ -1,0 +1,19 @@
+{
+ "name": "ألماني للأساسيات | فنجان قهوة",
+ "short_name": "ألماني ☕",
+ "dir": "rtl",
+ "lang": "ar",
+ "start_url": "./index.html",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#f7f0e4",
+ "theme_color": "#7a3b3b",
+ "icons": [
+  {
+   "src": "icon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml",
+   "purpose": "any"
+  }
+ ]
+}
